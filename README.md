@@ -37,3 +37,17 @@ After installing all the packages from requirements. Run the [app.py](https://gi
 Then in the command it will the show the link in which the projecct is running it should mostly be this website address. Cross check with the console to see the correct URL.
 
 `http://0.0.0.0:8080`
+
+## Output
+Developed the UI interface for the object trakcing to use them as a service, therefore the UI was developed using gradio.
+
+<div align="center">
+<p>
+<img src="Gradio UI.png"/>
+</p>
+<br>  
+</div>
+
+## Future Work
+
+Plan to deply the service and fine tune the object tracking
