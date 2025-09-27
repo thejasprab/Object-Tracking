@@ -1,4 +1,4 @@
-# Team 17 Object Tracking Project using Yolov7 + StrongSORT with OSNet
+# Object Tracking Project using Yolov7 + StrongSORT with OSNet
 
 
 
